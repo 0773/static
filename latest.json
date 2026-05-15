@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "notes": "版本更新说明，支持 Markdown",
+  "pub_date": "2025-05-15T10:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "签名内容（base64）",
+      "url": "https://raw.githubusercontent.com/0773/static/main/update.exe"
+    },
+    "darwin-x86_64": {
+      "signature": "签名内容",
+      "url": "https://your-server.com/releases/app-1.0.1-x64.dmg"
+    },
+    "darwin-aarch64": {
+      "signature": "签名内容",
+      "url": "https://your-server.com/releases/app-1.0.1-arm64.dmg"
+    },
+    "linux-x86_64": {
+      "signature": "签名内容",
+      "url": "https://your-server.com/releases/app-1.0.1-amd64.AppImage"
+    }
+  }
+}
